@@ -81,22 +81,22 @@
 * `<input type = "checkbox">` ที่จะกำหนดว่าสิ่งที่จะกรอกเข้ามาให้เป็นรูปแบบของช่องทำเครื่องหมายที่สามารถเลือกได้หลายอัน
 * `<input type = "color">` ที่จะกำหนดว่าสิ่งที่จะกรอกเข้ามาเป็นรูปแบบของการเลือกสี
 ```
- <input type="text" id="name" name="username">
+ <input type="text" name="username">
 ```
 ```
- <input type="password" id="password" name="password">
+ <input type="password" name="password">
 ```
 ```
- <input type="file" id="file" name="file">
+ <input type="file" name="file">
 ```
 ```
- <input type="radio" id="radio" name="radio">
+ <input type="radio" name="radio">
 ```
 ```
- <input type="checkbox" id="checkbox" name="checkbox">
+ <input type="checkbox" name="checkbox">
 ```
 ```
- <input type="color" id="name" name="color">
+ <input type="color" name="color">
 ```
 ```
  <input type="number" id="name" name="number">
@@ -104,8 +104,10 @@
 ### 7. Laber (ป้าย)
 ในการเขียนภาษา HTML ในการระบุว่าแบบฟอร์มต่างๆว่าเป็นของอะไร โดยจะใช้แท็กที่ชื่อว่า `<label></label>` ซึ่งหากใช้ร่วมกับ Attribute ที่มีชื่อว่า `for` เข้าไปในแท็ก <label> และใส่ attribute ชื่อ id เข้าไปในแท็ก <input> และตั้งชื่อให้เหมือนกัน ก็จะสามารถคลิกที่ข้อความเพื่อทำการกรอกข้อมูลได้
 ```
-<input type="checkbox" id="checkbox">
+<input type="checkbox">
+<label>checkbox 1</label>
 ```
 ```
-<input type="checkbox" id="checkbox1"><label for="checkbox1">checkbox 1</label>
+<input type="checkbox" id="checkbox1">
+<label for="checkbox1">checkbox 1</label>
 ```
